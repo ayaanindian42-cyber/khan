@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>moscart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🔵 NAVBAR -->
+<div class="navbar">
+  <h2>moscart</h2>
+
+  <input type="text" id="search" placeholder="Search products...">
+
+  <div class="nav-icons">
+<div class="account">
+  <img src="https://via.placeholder.com/1024" id="user-img">
+  <input type="file" id="image-selector" accept="image/*" style="display:none">
+  <span>Account</span>
+</div>
+
+    <div class="cart">
+      🛒 <span id="cart-count">0</span>
+    </div>
+  </div>
+</div>
+
+<!-- 📂 CATEGORIES -->
+
+<div class="categories">
+  <button onclick="filterProducts('all')">All</button>
+  <button onclick="filterProducts('electronics')">Electronics</button>
+  <button onclick="filterProducts('sports')">Sports</button>
+  <button onclick="filterProducts('toys')">Toys</button>
+</div>
+
+<!-- 🛍️ PRODUCTS -->
+<div id="products"></div>
+
+<!-- 💳 BOTTOM BAR -->
+<div class="bottom-bar">
+  <h3>Total: $<span id="total-price">0</span></h3>
+  <button onclick="checkout()">Checkout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

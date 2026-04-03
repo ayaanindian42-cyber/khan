@@ -1,0 +1,110 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f5f5f5;
+}
+
+/* 🔵 NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e3a8a;
+  color: white;
+  padding: 10px;
+}
+
+.navbar input {
+  width: 45%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.nav-icons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.account {
+  text-align: center;
+  cursor: pointer;
+}
+
+.account img {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.cart {
+  font-size: 18px;
+}
+
+/* 📂 CATEGORIES */
+.categories {
+  display: flex;
+  justify-content: space-around;
+  background: white;
+  padding: 10px;
+  font-weight: bold;
+  border-bottom: 1px solid #ccc;
+}
+
+/* 🛍️ PRODUCTS */
+#products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+  padding: 10px 10px 80px 10px; /* bottom padding so bottom-bar overlap na kare */
+}
+
+.product {
+  background: white;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.product img {
+  width: 100px;
+}
+
+/* 🔻 BOTTOM BAR */
+.bottom-bar {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 100%;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-top: 2px solid #ccc;
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+  z-index: 999;
+  transform: translateX(-50%);
+}
+
+.bottom-bar h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.bottom-bar button {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.bottom-bar button:hover {
+  background: #059669;
+}
